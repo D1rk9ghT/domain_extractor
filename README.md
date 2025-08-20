@@ -1,4 +1,4 @@
-# Burp Suite Domain Extractor (Filtered)
+# Burp Suite Domain Extractor
 
 A Burp Suite extension (written in Python/Jython) that extracts **all domains and subdomains** from requests and responses while you browse through Burp.  
 
